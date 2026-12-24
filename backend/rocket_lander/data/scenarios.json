@@ -1,0 +1,51 @@
+[
+  {
+    "id": "hover_test", "name": "Hover Test", "kind": "hover",
+    "description": "Start 100 m above the pad, upright and nearly hovering. Learn the controls and land gently.",
+    "planet": "earth", "ship": "hopper",
+    "start_altitude": 100, "start_speed": 0, "flight_path_angle": -90, "heading": 0, "start_downrange": 30,
+    "start_attitude": "upright", "legs_deployed": true, "start_throttle": 0.45, "time_limit": 900
+  },
+  {
+    "id": "lunar_landing", "name": "Lunar Landing", "kind": "descent",
+    "description": "3 km above the Moon, flying at 160 m/s. Brake with the engine, kill your sideways speed and land on the pad.",
+    "planet": "moon", "ship": "lunar_lander",
+    "start_altitude": 3000, "start_speed": 160, "flight_path_angle": -12, "heading": 90, "start_downrange": 4000,
+    "start_attitude": "retrograde", "time_limit": 900
+  },
+  {
+    "id": "booster_landing", "name": "Booster Return", "kind": "reentry",
+    "description": "A reusable booster falling back from 45 km at 1300 m/s. Grid fins out, entry burn, then a hoverslam onto the pad.",
+    "planet": "earth", "ship": "booster",
+    "start_altitude": 45000, "start_speed": 1300, "flight_path_angle": -55, "heading": 90, "start_downrange": 30000,
+    "auto_downrange": true, "start_attitude": "retrograde", "brakes_deployed": true, "time_limit": 900
+  },
+  {
+    "id": "mars_edl", "name": "Mars Entry, Descent & Landing", "kind": "reentry",
+    "description": "Hit the Martian atmosphere at 5.8 km/s. Survive the heat, open the supersonic chute, drop the shield and land.",
+    "planet": "mars", "ship": "mars_lander",
+    "start_altitude": 125000, "start_speed": 5800, "flight_path_angle": -11, "heading": 90, "start_downrange": 600000,
+    "auto_downrange": true, "start_attitude": "retrograde", "time_limit": 1800
+  },
+  {
+    "id": "earth_capsule", "name": "Capsule Return to Earth", "kind": "reentry",
+    "description": "Orbital re-entry at 7.6 km/s. Keep the heat shield forward, then arm the chutes (C).",
+    "planet": "earth", "ship": "capsule_return",
+    "start_altitude": 120000, "start_speed": 7600, "flight_path_angle": -2.5, "heading": 90, "start_downrange": 1500000,
+    "auto_downrange": true, "start_attitude": "retrograde", "time_limit": 3600
+  },
+  {
+    "id": "titan_descent", "name": "Titan Descent", "kind": "descent",
+    "description": "Drift down through Titan's soupy air under a parachute, then use the engine for a pinpoint landing.",
+    "planet": "titan", "ship": "titan_probe",
+    "start_altitude": 5000, "start_speed": 50, "flight_path_angle": -60, "heading": 90, "start_downrange": 2000,
+    "auto_downrange": true, "start_attitude": "retrograde", "time_limit": 3600
+  },
+  {
+    "id": "venus_descent", "name": "Venus Descent", "kind": "descent",
+    "description": "Fall through 90 bar of hot CO2 using airbrakes only. Engines would produce no thrust down here.",
+    "planet": "venus", "ship": "venus_probe",
+    "start_altitude": 6000, "start_speed": 15, "flight_path_angle": -85, "heading": 90, "start_downrange": 200,
+    "auto_downrange": true, "start_attitude": "retrograde", "brakes_deployed": true, "time_limit": 3600
+  }
+]

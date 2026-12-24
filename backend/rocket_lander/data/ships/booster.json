@@ -1,0 +1,13 @@
+{
+  "id": "booster", "name": "Reusable Booster",
+  "description": "Falcon-style first stage returning with ~12% propellant. Grid fins steer, and the engine cannot hover: time the hoverslam.",
+  "stack": [
+    {"part": "probe_core_l", "radial": [
+      {"part": "gridfin", "count": 4, "position": 0.5, "angle": 45},
+      {"part": "rcs_heavy", "count": 4, "position": 0.85, "angle": 0}
+    ]},
+    {"part": "tank_l", "fill": 0.12},
+    {"part": "tank_l", "fill": 0.12, "radial": [{"part": "leg_l", "count": 4, "position": 0.97, "angle": 45}]},
+    {"part": "engine_l_merlin"}
+  ]
+}

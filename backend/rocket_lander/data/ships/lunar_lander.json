@@ -1,0 +1,9 @@
+{
+  "id": "lunar_lander", "name": "Lunar Lander",
+  "description": "Crewed lander with an efficient vacuum engine. Only works where there is little or no air.",
+  "stack": [
+    {"part": "capsule_s", "radial": [{"part": "rcs_block", "count": 4, "position": 0.6, "angle": 45}]},
+    {"part": "tank_s_long", "radial": [{"part": "leg_s", "count": 4, "position": 0.95, "angle": 0}]},
+    {"part": "engine_s_vac"}
+  ]
+}

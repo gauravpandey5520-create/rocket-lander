@@ -1,0 +1,10 @@
+{
+  "id": "titan_probe", "name": "Titan Hopper",
+  "description": "Light probe with a drogue chute and a small engine for a precise touchdown in Titan's thick, cold air.",
+  "stack": [
+    {"part": "chute_drogue"},
+    {"part": "probe_core_s", "radial": [{"part": "rcs_block", "count": 4, "position": 0.5, "angle": 45}]},
+    {"part": "tank_s_short", "fill": 0.5, "radial": [{"part": "leg_s", "count": 4, "position": 0.95, "angle": 0}]},
+    {"part": "engine_xs_sl"}
+  ]
+}

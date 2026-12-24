@@ -1,0 +1,9 @@
+{
+  "id": "capsule_return", "name": "Capsule Return",
+  "description": "Mk1 capsule with a heat shield, two drogues and a main chute. No engine: arm the chutes (C) and ride it down.",
+  "stack": [
+    {"part": "chute_main_s"},
+    {"part": "capsule_s", "radial": [{"part": "chute_drogue_radial", "count": 2, "position": 0.3, "angle": 0}]},
+    {"part": "heatshield_s"}
+  ]
+}

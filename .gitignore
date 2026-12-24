@@ -1,0 +1,13 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# Front end
+frontend/node_modules/
+frontend/dist/
+
+# User data written by the game (saved ships, planets, scenarios and replays)
+saves/

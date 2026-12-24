@@ -1,0 +1,47 @@
+[
+  {
+    "id": "earth", "name": "Earth",
+    "description": "Home. Thick air, strong gravity: engines must lift a lot and parachutes work well.",
+    "radius": 6371000, "surface_gravity": 9.81, "surface_pressure": 101325, "surface_temperature": 288,
+    "molar_mass": 0.02897, "gamma": 1.4,
+    "sky_color": "#2f6fc0", "horizon_color": "#a9c9e8", "ground_color": "#5f7f3f", "ground_color2": "#8a7a5a",
+    "terrain": {"type": "hills", "amplitude": 120, "roughness": 0.5, "seed": 7, "pad_radius": 20},
+    "wind": {"speed": 6, "direction": 270, "gust_intensity": 0.3}
+  },
+  {
+    "id": "moon", "name": "Moon",
+    "description": "No air at all: no drag, no parachutes, no heating. Every bit of braking is done by engines.",
+    "radius": 1737400, "surface_gravity": 1.62, "surface_pressure": 0, "surface_temperature": 250,
+    "molar_mass": 0.02897, "gamma": 1.4,
+    "sky_color": "#000000", "horizon_color": "#000000", "ground_color": "#8f8f8f", "ground_color2": "#5c5c5c",
+    "terrain": {"type": "craters", "amplitude": 150, "roughness": 0.6, "seed": 3, "pad_radius": 20},
+    "wind": {"speed": 0, "direction": 0, "gust_intensity": 0}
+  },
+  {
+    "id": "mars", "name": "Mars",
+    "description": "Thin CO2 air: enough to burn up in, not enough to land on parachutes alone.",
+    "radius": 3389500, "surface_gravity": 3.71, "surface_pressure": 610, "surface_temperature": 210,
+    "molar_mass": 0.04334, "gamma": 1.29,
+    "sky_color": "#c98b55", "horizon_color": "#e8c39e", "ground_color": "#a0522d", "ground_color2": "#6b3a1e",
+    "terrain": {"type": "mountains", "amplitude": 300, "roughness": 0.55, "seed": 11, "pad_radius": 25},
+    "wind": {"speed": 10, "direction": 200, "gust_intensity": 0.5}
+  },
+  {
+    "id": "venus", "name": "Venus",
+    "description": "Crushing 92 bar CO2 atmosphere at 737 K. Most rocket nozzles produce no thrust at the surface.",
+    "radius": 6051800, "surface_gravity": 8.87, "surface_pressure": 9200000, "surface_temperature": 737,
+    "molar_mass": 0.04334, "gamma": 1.29,
+    "sky_color": "#c9a24f", "horizon_color": "#f0d080", "ground_color": "#7a5a30", "ground_color2": "#4a3520",
+    "terrain": {"type": "hills", "amplitude": 200, "roughness": 0.4, "seed": 5, "pad_radius": 25},
+    "wind": {"speed": 1, "direction": 90, "gust_intensity": 0.2}
+  },
+  {
+    "id": "titan", "name": "Titan",
+    "description": "Saturn's moon: low gravity with air thicker than Earth's. Parachutes are extremely effective.",
+    "radius": 2574700, "surface_gravity": 1.352, "surface_pressure": 146700, "surface_temperature": 94,
+    "molar_mass": 0.028, "gamma": 1.4,
+    "sky_color": "#b8802a", "horizon_color": "#d8a84a", "ground_color": "#5a4a2a", "ground_color2": "#3a3020",
+    "terrain": {"type": "dunes", "amplitude": 60, "roughness": 0.4, "seed": 2, "pad_radius": 20},
+    "wind": {"speed": 1.5, "direction": 120, "gust_intensity": 0.2}
+  }
+]

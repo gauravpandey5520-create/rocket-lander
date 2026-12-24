@@ -1,0 +1,12 @@
+{
+  "id": "mars_lander", "name": "Mars EDL Lander",
+  "description": "Wide aeroshell for entry, supersonic chute to slow down, then drop the shield (Space) and land on the engine.",
+  "stack": [
+    {"part": "chute_supersonic"},
+    {"part": "probe_core_s", "radial": [{"part": "rcs_block", "count": 4, "position": 0.5, "angle": 45}]},
+    {"part": "tank_s_short", "radial": [{"part": "leg_s", "count": 4, "position": 0.95, "angle": 0}]},
+    {"part": "engine_s_vac"},
+    {"part": "decoupler_s"},
+    {"part": "heatshield_aeroshell"}
+  ]
+}

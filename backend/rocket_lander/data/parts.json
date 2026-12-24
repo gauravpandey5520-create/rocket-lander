@@ -1,0 +1,303 @@
+[
+  {
+    "id": "probe_core_s", "name": "Probe Core (1.25 m)", "category": "command",
+    "description": "Uncrewed flight computer with a small reaction wheel and a little RCS propellant.",
+    "mass": 120, "length": 0.5, "diameter_top": 1.25, "diameter_bottom": 1.25, "color": "#d0d0d0",
+    "max_temp": 1200, "max_q": 120000, "max_g": 50, "max_impact": 8,
+    "cd_top": 0.8, "cd_bottom": 0.8, "cd_side": 1.0, "mono": 10, "command": true, "reaction_wheel": 1500
+  },
+  {
+    "id": "probe_core_l", "name": "Booster Avionics Ring (3.7 m)", "category": "command",
+    "description": "Flight computer and interstage section for large boosters. Open interstage top.",
+    "mass": 900, "length": 1.2, "diameter_top": 3.7, "diameter_bottom": 3.7, "color": "#e8e8e8",
+    "max_temp": 1100, "max_q": 150000, "max_g": 30, "max_impact": 8,
+    "cd_top": 1.0, "cd_bottom": 0.9, "cd_side": 1.0, "mono": 0, "command": true, "reaction_wheel": 20000
+  },
+  {
+    "id": "capsule_s", "name": "Mk1 Capsule (1.25 m, 1 crew)", "category": "command",
+    "description": "Small crewed capsule with an insulated, blunt base. Tough enough for chute landings.",
+    "mass": 840, "length": 1.3, "diameter_top": 0.625, "diameter_bottom": 1.25, "color": "#b8b8b0",
+    "max_temp": 1500, "max_q": 150000, "max_g": 25, "max_impact": 12,
+    "cd_top": 0.5, "cd_bottom": 1.3, "cd_side": 0.9, "nose_radius_top": 0.3, "nose_radius_bottom": 1.2,
+    "mono": 10, "command": true, "crew": 1, "reaction_wheel": 3000
+  },
+  {
+    "id": "capsule_m", "name": "Mk3 Capsule (2.5 m, 3 crew)", "category": "command",
+    "description": "Large crewed capsule. Heavy, but has a strong reaction wheel and RCS supply.",
+    "mass": 4000, "length": 2.4, "diameter_top": 1.0, "diameter_bottom": 2.5, "color": "#b8b8b0",
+    "max_temp": 1500, "max_q": 150000, "max_g": 25, "max_impact": 12,
+    "cd_top": 0.5, "cd_bottom": 1.3, "cd_side": 0.9, "nose_radius_top": 0.5, "nose_radius_bottom": 2.4,
+    "mono": 40, "command": true, "crew": 3, "reaction_wheel": 15000
+  },
+
+  {
+    "id": "nose_s", "name": "Nose Cone (1.25 m)", "category": "nose",
+    "description": "Pointy aerodynamic cap. Low drag when flying nose-first.",
+    "mass": 90, "length": 1.6, "diameter_top": 0.05, "diameter_bottom": 1.25, "color": "#f2f2f2",
+    "max_temp": 1500, "cd_top": 0.25, "cd_bottom": 1.0, "cd_side": 0.8, "nose_radius_top": 0.2
+  },
+  {
+    "id": "nose_m", "name": "Nose Cone (2.5 m)", "category": "nose",
+    "description": "Pointy aerodynamic cap. Low drag when flying nose-first.",
+    "mass": 350, "length": 3.2, "diameter_top": 0.1, "diameter_bottom": 2.5, "color": "#f2f2f2",
+    "max_temp": 1500, "cd_top": 0.25, "cd_bottom": 1.0, "cd_side": 0.8, "nose_radius_top": 0.4
+  },
+  {
+    "id": "nose_l", "name": "Nose Cone (3.7 m)", "category": "nose",
+    "description": "Pointy aerodynamic cap. Low drag when flying nose-first.",
+    "mass": 800, "length": 4.5, "diameter_top": 0.15, "diameter_bottom": 3.7, "color": "#f2f2f2",
+    "max_temp": 1500, "cd_top": 0.25, "cd_bottom": 1.0, "cd_side": 0.8, "nose_radius_top": 0.6
+  },
+
+  {
+    "id": "tank_xs", "name": "Fuel Tank XS-50 (0.625 m)", "category": "tank",
+    "description": "Tiny propellant tank for probes and mini landers.",
+    "mass": 25, "length": 0.6, "diameter_top": 0.625, "diameter_bottom": 0.625, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 200
+  },
+  {
+    "id": "tank_s_short", "name": "Fuel Tank S-200 (1.25 m)", "category": "tank",
+    "description": "Short 1.25 m propellant tank.",
+    "mass": 230, "length": 1.9, "diameter_top": 1.25, "diameter_bottom": 1.25, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 1800
+  },
+  {
+    "id": "tank_s_long", "name": "Fuel Tank S-400 (1.25 m)", "category": "tank",
+    "description": "Long 1.25 m propellant tank.",
+    "mass": 450, "length": 3.75, "diameter_top": 1.25, "diameter_bottom": 1.25, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 3600
+  },
+  {
+    "id": "tank_m_short", "name": "Fuel Tank M-800 (2.5 m)", "category": "tank",
+    "description": "Short 2.5 m propellant tank.",
+    "mass": 900, "length": 1.9, "diameter_top": 2.5, "diameter_bottom": 2.5, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 7200
+  },
+  {
+    "id": "tank_m_long", "name": "Fuel Tank M-1600 (2.5 m)", "category": "tank",
+    "description": "Long 2.5 m propellant tank.",
+    "mass": 1800, "length": 3.75, "diameter_top": 2.5, "diameter_bottom": 2.5, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 14400
+  },
+  {
+    "id": "tank_l", "name": "Booster Tank L-80 (3.7 m)", "category": "tank",
+    "description": "10 m long booster tank section. Boosters usually return with only a few percent of it filled.",
+    "mass": 6000, "length": 10.0, "diameter_top": 3.7, "diameter_bottom": 3.7, "color": "#f0f0f0",
+    "max_temp": 1100, "max_q": 120000, "fuel": 80000
+  },
+  {
+    "id": "mono_tank_s", "name": "RCS Propellant Tank (1.25 m)", "category": "tank",
+    "description": "Monopropellant for RCS thrusters.",
+    "mass": 60, "length": 0.5, "diameter_top": 1.25, "diameter_bottom": 1.25, "color": "#f5e6a8",
+    "max_temp": 1100, "mono": 300
+  },
+
+  {
+    "id": "adapter_m_s", "name": "Adapter Tank 2.5 -> 1.25 m", "category": "adapter",
+    "description": "Conical adapter: 1.25 m on top, 2.5 m below. Holds some propellant.",
+    "mass": 150, "length": 1.0, "diameter_top": 1.25, "diameter_bottom": 2.5, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 1000
+  },
+  {
+    "id": "adapter_l_m", "name": "Adapter Tank 3.7 -> 2.5 m", "category": "adapter",
+    "description": "Conical adapter: 2.5 m on top, 3.7 m below. Holds some propellant.",
+    "mass": 400, "length": 1.5, "diameter_top": 2.5, "diameter_bottom": 3.7, "color": "#e6e6e6",
+    "max_temp": 1100, "fuel": 5000
+  },
+
+  {
+    "id": "engine_xs_vac", "name": "Ant Vacuum Engine (0.625 m)", "category": "engine",
+    "description": "Tiny, efficient vacuum engine. Useless in thick air. No gimbal.",
+    "mass": 25, "length": 0.5, "diameter_top": 0.625, "diameter_bottom": 0.3, "color": "#707070",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 2500, "isp_vac": 315, "exit_area": 0.05, "min_throttle": 0.0, "gimbal": 0}
+  },
+  {
+    "id": "engine_xs_sl", "name": "Spark Engine (0.625 m)", "category": "engine",
+    "description": "Small throttleable sea-level engine for light probes and landers.",
+    "mass": 120, "length": 0.6, "diameter_top": 0.625, "diameter_bottom": 0.32, "color": "#5e5e5e",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 18000, "isp_vac": 290, "exit_area": 0.02, "min_throttle": 0.1, "gimbal": 5}
+  },
+  {
+    "id": "engine_s_vac", "name": "Terrier Vacuum Engine (1.25 m)", "category": "engine",
+    "description": "Efficient lander engine with a big nozzle: strong in vacuum, weak in thick air. Deep throttling.",
+    "mass": 450, "length": 1.2, "diameter_top": 1.25, "diameter_bottom": 0.84, "color": "#6a6a6a",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 60000, "isp_vac": 345, "exit_area": 0.55, "min_throttle": 0.1, "gimbal": 4}
+  },
+  {
+    "id": "engine_s_sl", "name": "Swivel Engine (1.25 m)", "category": "engine",
+    "description": "Sea-level engine with a small nozzle. Works in thick atmospheres.",
+    "mass": 800, "length": 1.5, "diameter_top": 1.25, "diameter_bottom": 0.56, "color": "#5e5e5e",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 140000, "isp_vac": 300, "exit_area": 0.25, "min_throttle": 0.2, "gimbal": 5}
+  },
+  {
+    "id": "engine_m_sl", "name": "Reliant Engine (2.5 m)", "category": "engine",
+    "description": "Powerful sea-level engine for medium ships.",
+    "mass": 2000, "length": 2.2, "diameter_top": 2.5, "diameter_bottom": 0.87, "color": "#5e5e5e",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 450000, "isp_vac": 305, "exit_area": 0.6, "min_throttle": 0.35, "gimbal": 5}
+  },
+  {
+    "id": "engine_m_vac", "name": "Poodle Vacuum Engine (2.5 m)", "category": "engine",
+    "description": "Large vacuum engine with a huge nozzle. Produces no thrust at Earth sea level.",
+    "mass": 1700, "length": 2.0, "diameter_top": 2.5, "diameter_bottom": 1.6, "color": "#6a6a6a",
+    "max_temp": 1500, "max_impact": 5, "cd_top": 0.8, "cd_bottom": 0.9,
+    "engine": {"thrust_vac": 250000, "isp_vac": 350, "exit_area": 2.0, "min_throttle": 0.1, "gimbal": 4}
+  },
+  {
+    "id": "engine_l_merlin", "name": "Merlin-class Engine Section (3.7 m)", "category": "engine",
+    "description": "Booster engine section. Cannot throttle below 40%, so it cannot hover: land with a hoverslam!",
+    "mass": 2400, "length": 3.0, "diameter_top": 3.7, "diameter_bottom": 1.06, "color": "#4a4a4a",
+    "max_temp": 1500, "max_q": 150000, "max_impact": 5, "cd_top": 0.9, "cd_bottom": 1.0, "nose_radius_bottom": 1.8,
+    "engine": {"thrust_vac": 934000, "isp_vac": 311, "exit_area": 0.88, "min_throttle": 0.4, "gimbal": 5}
+  },
+
+  {
+    "id": "heatshield_s", "name": "Heat Shield (1.25 m)", "category": "heatshield",
+    "description": "Ablative heat shield. Must face the airflow during re-entry. Includes 100 kg of ablator.",
+    "mass": 250, "length": 0.3, "diameter_top": 1.25, "diameter_bottom": 1.35, "color": "#5b4636",
+    "max_temp": 3300, "max_q": 200000, "max_impact": 9, "cd_top": 0.9, "cd_bottom": 1.5,
+    "nose_radius_bottom": 1.6, "ablator": 100
+  },
+  {
+    "id": "heatshield_m", "name": "Heat Shield (2.5 m)", "category": "heatshield",
+    "description": "Ablative heat shield. Must face the airflow during re-entry. Includes 400 kg of ablator.",
+    "mass": 900, "length": 0.4, "diameter_top": 2.5, "diameter_bottom": 2.65, "color": "#5b4636",
+    "max_temp": 3300, "max_q": 200000, "max_impact": 9, "cd_top": 0.9, "cd_bottom": 1.5,
+    "nose_radius_bottom": 3.0, "ablator": 400
+  },
+  {
+    "id": "heatshield_l", "name": "Heat Shield (3.7 m)", "category": "heatshield",
+    "description": "Ablative heat shield. Must face the airflow during re-entry. Includes 800 kg of ablator.",
+    "mass": 1800, "length": 0.5, "diameter_top": 3.7, "diameter_bottom": 3.9, "color": "#5b4636",
+    "max_temp": 3300, "max_q": 200000, "max_impact": 9, "cd_top": 0.9, "cd_bottom": 1.5,
+    "nose_radius_bottom": 4.5, "ablator": 800
+  },
+  {
+    "id": "heatshield_aeroshell", "name": "Entry Aeroshell (4.5 m)", "category": "heatshield",
+    "description": "Wide, light 70-degree aeroshell for planetary entry (like Viking or Curiosity). Huge drag for its mass.",
+    "mass": 700, "length": 0.6, "diameter_top": 2.0, "diameter_bottom": 4.5, "color": "#6b4a32",
+    "max_temp": 3000, "max_q": 150000, "max_impact": 9, "cd_top": 0.9, "cd_bottom": 1.6,
+    "nose_radius_bottom": 5.0, "ablator": 250
+  },
+
+  {
+    "id": "decoupler_s", "name": "Decoupler (1.25 m)", "category": "decoupler",
+    "description": "Staging (Space) splits the ship here. The side without a command part is dropped.",
+    "mass": 60, "length": 0.2, "diameter_top": 1.25, "diameter_bottom": 1.25, "color": "#c9a23a",
+    "max_temp": 1300, "decoupler": {"impulse": 800}
+  },
+  {
+    "id": "decoupler_m", "name": "Decoupler (2.5 m)", "category": "decoupler",
+    "description": "Staging (Space) splits the ship here. The side without a command part is dropped.",
+    "mass": 200, "length": 0.3, "diameter_top": 2.5, "diameter_bottom": 2.5, "color": "#c9a23a",
+    "max_temp": 1300, "decoupler": {"impulse": 4000}
+  },
+  {
+    "id": "decoupler_l", "name": "Decoupler (3.7 m)", "category": "decoupler",
+    "description": "Staging (Space) splits the ship here. The side without a command part is dropped.",
+    "mass": 450, "length": 0.4, "diameter_top": 3.7, "diameter_bottom": 3.7, "color": "#c9a23a",
+    "max_temp": 1300, "decoupler": {"impulse": 10000}
+  },
+
+  {
+    "id": "chute_drogue", "name": "Drogue Chute (stack)", "category": "parachute",
+    "description": "Small, strong parachute. Can open at high speed to stabilise and slow the ship.",
+    "mass": 60, "length": 0.35, "diameter_top": 0.35, "diameter_bottom": 0.625, "color": "#e07b39",
+    "max_temp": 900, "cd_top": 0.5, "cd_bottom": 0.8,
+    "chute": {"canopy_diameter": 6.0, "cd": 0.6, "max_q": 20000, "max_mach": 1.6, "deploy_time": 1.5}
+  },
+  {
+    "id": "chute_supersonic", "name": "Supersonic Chute (stack)", "category": "parachute",
+    "description": "Big disk-gap-band chute for thin atmospheres like Mars. Opens up to Mach 2.3 but only at low dynamic pressure.",
+    "mass": 120, "length": 0.45, "diameter_top": 0.5, "diameter_bottom": 1.0, "color": "#f0f0f0",
+    "max_temp": 900, "cd_top": 0.5, "cd_bottom": 0.8,
+    "chute": {"canopy_diameter": 16.0, "cd": 0.6, "max_q": 1500, "max_mach": 2.3, "deploy_time": 2.0}
+  },
+  {
+    "id": "chute_main_s", "name": "Main Chute (stack, 0.625 m)", "category": "parachute",
+    "description": "Large main parachute for the final descent. Once armed (C) it opens below 2.5 km if slow enough; rips if opened too fast.",
+    "mass": 100, "length": 0.4, "diameter_top": 0.35, "diameter_bottom": 0.625, "color": "#d94f3d",
+    "max_temp": 850, "cd_top": 0.5, "cd_bottom": 0.8,
+    "chute": {"canopy_diameter": 22.0, "cd": 0.8, "max_q": 2500, "max_mach": 0.6, "deploy_time": 3.0, "deploy_altitude": 2500}
+  },
+  {
+    "id": "chute_main_m", "name": "Main Chute (stack, 1.0 m)", "category": "parachute",
+    "description": "Very large main parachute for heavy capsules.",
+    "mass": 250, "length": 0.5, "diameter_top": 0.6, "diameter_bottom": 1.0, "color": "#d94f3d",
+    "max_temp": 850, "cd_top": 0.5, "cd_bottom": 0.8,
+    "chute": {"canopy_diameter": 35.0, "cd": 0.8, "max_q": 2500, "max_mach": 0.6, "deploy_time": 3.5, "deploy_altitude": 2500}
+  },
+  {
+    "id": "chute_radial", "name": "Radial Chute", "category": "parachute", "attach": "radial",
+    "description": "Side-mounted main parachute.",
+    "mass": 80, "length": 0.8, "span": 0.25, "color": "#d94f3d", "max_temp": 850,
+    "chute": {"canopy_diameter": 18.0, "cd": 0.8, "max_q": 2500, "max_mach": 0.6, "deploy_time": 3.0, "deploy_altitude": 2500}
+  },
+  {
+    "id": "chute_drogue_radial", "name": "Radial Drogue Chute", "category": "parachute", "attach": "radial",
+    "description": "Side-mounted drogue parachute.",
+    "mass": 40, "length": 0.6, "span": 0.2, "color": "#e07b39", "max_temp": 900,
+    "chute": {"canopy_diameter": 3.5, "cd": 0.6, "max_q": 12000, "max_mach": 1.6, "deploy_time": 1.5}
+  },
+
+  {
+    "id": "fin_s", "name": "Basic Fin", "category": "fin", "attach": "radial",
+    "description": "Fixed fin. Adds stability: put fins at the end of the ship that faces away from the airflow.",
+    "mass": 40, "length": 1.0, "span": 0.7, "color": "#e04848", "max_temp": 1300, "max_q": 80000,
+    "fin": {"area": 0.5}
+  },
+  {
+    "id": "fin_l", "name": "Large Delta Fin", "category": "fin", "attach": "radial",
+    "description": "Large fixed fin.",
+    "mass": 150, "length": 2.0, "span": 1.4, "color": "#e04848", "max_temp": 1300, "max_q": 80000,
+    "fin": {"area": 2.0}
+  },
+  {
+    "id": "gridfin", "name": "Grid Fin", "category": "gridfin", "attach": "radial",
+    "description": "Steerable titanium lattice fin. Deploys with the brakes (B). Steers and slows the ship in atmosphere.",
+    "mass": 250, "length": 0.4, "span": 1.5, "color": "#9a9aa0", "max_temp": 1900, "max_q": 90000,
+    "fin": {"area": 1.6, "max_deflection": 25, "deflection_rate": 60, "deployable": true, "deploy_time": 1.0}
+  },
+  {
+    "id": "airbrake", "name": "Airbrake Panel", "category": "airbrake", "attach": "radial",
+    "description": "Drag panel that opens with the brakes (B). Rips off above 40 kPa when deployed.",
+    "mass": 60, "length": 1.0, "span": 0.15, "color": "#8a8f98", "max_temp": 1300, "max_q": 40000,
+    "airbrake": {"area": 0.6, "cd": 1.2}
+  },
+
+  {
+    "id": "leg_s", "name": "Landing Leg (small)", "category": "leg", "attach": "radial",
+    "description": "Deploys with G. Make sure the feet reach below the engine nozzle.",
+    "mass": 60, "length": 2.4, "span": 0.25, "color": "#c8c8c8", "max_temp": 1200, "max_q": 15000, "max_impact": 8,
+    "leg": {"length": 2.4, "spread": 30, "stroke": 0.35, "deploy_time": 1.5}
+  },
+  {
+    "id": "leg_m", "name": "Landing Leg (medium)", "category": "leg", "attach": "radial",
+    "description": "Sturdy landing leg for medium ships.",
+    "mass": 220, "length": 4.0, "span": 0.35, "color": "#c8c8c8", "max_temp": 1200, "max_q": 15000, "max_impact": 9,
+    "leg": {"length": 4.0, "spread": 32, "stroke": 0.5, "deploy_time": 1.8}
+  },
+  {
+    "id": "leg_l", "name": "Booster Landing Leg", "category": "leg", "attach": "radial",
+    "description": "Long carbon-fibre leg for boosters. Stows flat against the hull.",
+    "mass": 550, "length": 9.0, "span": 0.5, "color": "#2b2b2b", "max_temp": 1300, "max_q": 15000, "max_impact": 8,
+    "leg": {"length": 9.0, "spread": 35, "stroke": 0.8, "deploy_time": 2.5}
+  },
+
+  {
+    "id": "rcs_block", "name": "RCS Thruster Block", "category": "rcs", "attach": "radial",
+    "description": "Four small thrusters for rotation and translation. Uses monopropellant (toggle with R).",
+    "mass": 40, "length": 0.3, "span": 0.2, "color": "#f2f2f2", "max_temp": 1300,
+    "rcs": {"thrust": 1000, "isp": 240}
+  },
+  {
+    "id": "rcs_heavy", "name": "Heavy Cold-Gas RCS", "category": "rcs", "attach": "radial",
+    "description": "Strong nitrogen cold-gas thrusters for boosters. Low efficiency.",
+    "mass": 120, "length": 0.5, "span": 0.3, "color": "#d8d8d8", "max_temp": 1300, "mono": 150,
+    "rcs": {"thrust": 5000, "isp": 75}
+  }
+]

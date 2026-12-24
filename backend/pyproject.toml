@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocket-lander"
+version = "0.1.0"
+description = "3D rocket landing simulator: Python physics server with a Three.js browser front end"
+requires-python = ">=3.11"
+# Only numpy is required: the web server, WebSocket handling and schema validation use the
+# Python standard library. Tests use unittest: python -m unittest discover -s tests
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.scripts]
+rocket-lander = "rocket_lander.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["rocket_lander*"]
+
+[tool.setuptools.package-data]
+rocket_lander = ["data/*.json", "data/ships/*.json"]

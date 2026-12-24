@@ -1,0 +1,8 @@
+{
+  "id": "venus_probe", "name": "Venus Drag Probe",
+  "description": "Rockets are useless at Venus' surface, so this probe lands on airbrakes alone in the super-dense air.",
+  "stack": [
+    {"part": "capsule_s", "radial": [{"part": "airbrake", "count": 8, "position": 0.55, "angle": 0}]},
+    {"part": "heatshield_s"}
+  ]
+}
